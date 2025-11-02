@@ -1,0 +1,317 @@
+<doctype html>
+    <html>
+        <head>     
+<div style="background-color: green;">
+  <div style="text-align: center;padding-top: 15px;">
+        <tittle style="text-align: center;color: white;font-size: larger;">FURNITURE WORKSHOP</tittle>  
+        </div>
+            <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+        </head>
+            
+                
+  <style>
+    
+    body {
+      margin:0;
+      font-family: Arial, sans-serif;
+    }
+
+    nav {
+      background-color:r;
+      color: green;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #ffcc00;
+    }
+
+    /* Hamburger icon */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .bar {
+      width: 25px;
+      height: 3px;
+      background-color:white;
+      margin: 4px 0;
+    }
+
+    /* Responsive styles */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: green;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        text-align: center;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+<ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="About us.html">About us</a></li>
+      <li><a href="Products.html">Products</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+ <div class="hamburger" id="hamburger">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+  </nav>
+
+  <script>
+    // Toggle menu
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+  <style>
+  
+  .container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:left;
+    gap:15px;
+  }
+  .product{
+    background-color:white;
+    border-radius:10px;
+    box-shadow:02px 5px;
+    width:150px;
+    text-align:center;
+    padding:15px;
+  }
+
+  .product img{
+    width:100%;
+    height:100px;
+    object-fit:cover;
+  }
+  .price{
+    font-size:20px;
+    font-weight:bold;
+  }
+  .buy-btn{
+    color:blue;
+    border:none;
+    padding:8px 15px;
+    border-radius:100px;
+  }
+  .buy-btn:hover{
+    background-color:#0056b3;
+  }
+  </style>
+      <h2 style="color: white;"><marquee>WELCOME TO G&S BUSINESS STORE</marquee></h2>
+   </div>
+   <div style="text-align: right;">
+   <a class="next" href="Products.html">Choose from our amazing products</a></div>
+   <h1>OUR PRODUCTS</h1>
+   
+   <div class="container">
+    <div class="product">
+  <img src="IMAGE (13).jpg"width="150px"height="15px" alt="product 1">
+  <p class="price">450000</p>
+  <button class="buy-btn">Buy now</button>
+  </div>
+   <div class="container">
+    <div class="product">
+  <img src="IMAGE (21).jpg"width="150px"height="150px" alt="product 2">
+  <p class="price">500000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div>
+ <div class="container">
+    <div class="product">
+  <img src="IMAGE (25).jpg"width="150px"height="150px" alt="product 3">
+  <p class="price">650000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div> 
+ <div class="container">
+    <div class="product">
+  <img src="IMG40.png"width="150px"height="150px" alt="product 4">
+  <p class="price">600000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div>   
+ <div class="container">
+    <div class="product">
+  <img src="img37.jpeg"width="150px"height="150px" alt="product 5">
+  <p class="price">450000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div>        
+  <div class="container">
+    <div class="product">
+  <img src="IMAGE (6).jpg"width="150px"height="150px" alt="product 6">
+  <p class="price">500000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div> 
+  <div class="container">
+    <div class="product">
+  <img src="IMAGE (7).jpg"width="150px"height="150px" alt="product 7">
+  <p class="price">600000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div> 
+    <div class="container">
+    <div class="product">
+  <img src="IMAGE (2).jpg"width="150px"height="150px" alt="product 8">
+  <p class="price">550000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div> 
+  <div class="container">
+    <div class="product">
+  <img src="img45.png"width="150px"height="150px" alt="product 9">
+  <p class="price">750000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div>
+  <div class="container">
+    <div class="product">
+  <img src="IMG39.png"width="150px"height="150px" alt="product 10">
+  <p class="price">350000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div>
+  
+  <div class="container">
+    <div class="product">
+   <img src="IMG50.png"width="150px"height="150px" alt="product 11">
+  <p class="price">600000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div> 
+ <div class="container">
+    <div class="product">
+   <img src="IMG51.png"width="150px"height="150px" alt="product 12">
+  <p class="price">550000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div> 
+   <div class="container">
+    <div class="product">
+   <img src="IMG52.png"width="150px"height="150px" alt="product 13">
+  <p class="price">650000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div> 
+  <div class="container">
+    <div class="product">
+   <img src="IMG53.png"width="150px"height="150px" alt="product 14">
+  <p class="price">1200000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div>
+   <div class="container">
+    <div class="product">
+   <img src="IMG55.png"width="150px"height="150px" alt="product 16">
+  <p class="price">600000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div>
+  <div class="container">
+    <div class="product">
+   <img src="IMAGE (5).jpg"width="150px"height="150px" alt="product 17">
+  <p class="price">350000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div>
+  <div class="container">
+    <div class="product">
+   <img src="IMAGE (12).jpg"width="150px"height="150px" alt="product 18">
+  <p class="price">150000</p>
+  <button class="buy-btn">Buy now</button>
+  </div></div></div>
+  <style>
+  .container{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+padding: 10px;
+  }
+  .column{
+    flex: 1;
+    background-color: ;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+  }
+</style>
+<div style="background-color: aquamarine;">
+  <div class="container">
+    <div class="column">
+
+  <p>GET IN TOUCH</p>
+  <P>Phone numbers<br>
+  +256708196553<br>
++256786721433<br></P>
+</div>
+<div class="column">
+<p>Email Address<br>
+ssonkod256@gmail.com<br>
+located in kyengera central</p>
+</div>
+<div class="column">
+<p>Follow us on:</p>
+ <p style="text-align: center;">
+            <a href="https://wa.me/256708196553"target="_blank">
+                <img src="img34.jpg"alt="whatsapp"style="width:30px;height:30px;">
+                <a href="https://wa.me/256708196553"target="_blank">
+                <img src="img35.jpg"alt="facebook"style="width:30px;height:30px;">
+               <a href="https://wa.me/256708196553"target="_blank">
+                <img src="img36.webp"alt="whatsapp"style="width:30px;height:30px;">
+                </a>
+                </div>
+  
+                <div class="column">
+<p>WORKING HOURS<br>
+Monday to sunday:8:00am to 6:00pm<br></p>
+</div></div>
+<div style="text-align: center;">
+  <a class="next" href="index.html">PREVIOUS</a>
+		<a class="next" href="About us.html">NEXT</a>
+</div>
+</div>
+</div>
+<footer>
+ <li><p style="color: blue;text-align: center;">Copyright  &copy2025 G&S All rights reserved for quality furniture</p></li>
+  </a>
+</div>
+</div>
+</footer>
+
+
+</html>

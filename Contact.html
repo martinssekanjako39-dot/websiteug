@@ -1,0 +1,178 @@
+<doctype html>
+    <html> 
+        <head>
+          <div style="background-color: green;text-align: center;padding-top: 15px;font-size: larger;">
+        <tittle style="color: white;">FURNITURE WORKSHOP</tittle>  
+         
+
+            <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+        </head>
+            
+                
+  <style>
+    /* Basic styling */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    nav {
+      background-color: r;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #ffcc00;
+    }
+
+    /* Hamburger icon */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .bar {
+      width: 25px;
+      height: 3px;
+      background-color:white;
+      margin: 4px 0;
+    }
+
+    /* Responsive styles */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color:green;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        text-align: center;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+<ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="About us.html">About us</a></li>
+      <li><a href="Products.html">Products</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+ <div class="hamburger" id="hamburger">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+  </nav>
+
+  <script>
+    
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+   <h2 style="color: white;"><marquee>WELCOME TO G&S BUSINESS STORE</marquee></h2>
+   </div>
+   <div style="background-color: beige;margin: 10px;">
+   <p>Contact us</p>
+   <p>Phone numbers<br>
+  +256708196553<br>
++256786721433<br></p>
+<p>Email Address<br>
+ssonkod256@gmail.com<br>
+located in kyengera central</p>
+<p style="color: blue;">Follow us on:</p>
+ <p style="text-align: left;word-spacing: 2px;">
+            <a href="https://wa.me/256708196553"target="_blank">
+                <img src="img34.jpg"alt="whatsapp"style="width:30px;height:30px;">
+                <a href="https://wa.me/256708196553"target="_blank">
+                <img src="img35.jpg"alt="facebook"style="width:30px;height:30px;">
+               <a href="https://wa.me/256708196553"target="_blank">
+                <img src="img36.webp"alt="whatsapp"style="width:30px;height:30px;">
+               </p>
+              </a>
+              <style>
+               input,textarea{
+                width:50%;
+padding:12px;
+border-radius:8px;
+border:1px solid black;
+box-sizing:border-box;
+margin: 15px;
+
+              }
+              button{
+                padding: 20px;
+                background-color: green;
+                width: 30%;
+                color: white;
+                border-radius:8px;
+                margin-bottom: 20px;
+                
+              }
+
+              </style>
+
+<p>Need information fill the form and send to us</p>
+<form>
+      <label for="fname">first name:</label><br>
+                        <input type="text"id="fname"name="fname"required><br>
+                        <label for ="name">last name:</label><br>
+                        <input type="text"id="name" name="name"required><br>
+                        <label for="phone">phone number:</label><br>
+                        <input type="text"id="phone" phone="phone"required><br>
+                        <label for ="e-mail">E-mail address:</label><br>
+                        <input type="text"id="e-mail" e-mail="e-mail"required><br>
+                        <label for="message">Your message:</label><br>
+                        <textarea name="message"rows="5"cols="30"></textarea><br>
+
+                        <button type="submit"class="submit-btn">submit your message</button>
+</div>
+                    </form>
+<footer>
+  <div style="color: blue;text-align: center;">
+   
+<a class="next" href="index.html">PREVIOUS</a>
+		<a class="next" href="About us.html">NEXT</a>
+  <p>copyright &copy2025 All rights reserved by G&S for quality furniture</p>
+  </div>
+</footer>
